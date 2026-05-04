@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Алтай в июле — ретрит-путешествие</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+</head>
+<body class="bg-white text-gray-900">
+
+<!-- FLOATING TELEGRAM BUTTON -->
+<a href="https://t.me/irina810k" target="_blank" class="fixed bottom-6 right-6 z-50 bg-blue-500 hover:bg-blue-600 text-white p-4 rounded-full shadow-xl flex items-center justify-center">
+  <!-- Telegram Icon -->
+  <svg xmlns="http://www.w3.org/2000/svg" width="24" height="24" fill="currentColor" viewBox="0 0 24 24">
+    <path d="M9.993 15.672l-.396 4.062c.567 0 .813-.243 1.108-.534l2.658-2.52 5.508 4.02c1.008.558 1.725.264 1.98-.936l3.588-16.824.001-.001c.315-1.47-.531-2.046-1.512-1.68L1.17 9.675c-1.422.558-1.401 1.356-.243 1.716l5.868 1.83L20.22 4.47c.63-.396 1.2-.177.729.219"/>
+  </svg>
+</a>
+
+<!-- HERO -->
+<section class="h-screen flex items-center justify-center text-center text-white bg-fixed bg-center bg-cover" style="background-image:linear-gradient(rgba(0,0,0,0.45), rgba(0,0,0,0.45)), url('https://i.ibb.co/KcYM6Nyp/9041580.jpg');">
+  <div class="bg-black/60 p-10 rounded-3xl max-w-2xl">
+    <h1 class="text-5xl font-bold mb-4">Алтай в июле</h1>
+    <p class="text-xl mb-6 max-w-xl mx-auto leading-relaxed">Это не просто путешествие на Алтай. Это пространство, где ты замедляешься, слышишь себя и по-настоящему отдыхаешь. Мы будем жить у Телецкого озера, гулять по местам силы, ездить к водопадам и проживать глубокие практики, которые помогают перезагрузиться и набраться энергии. Без спешки, без перегрузки — только ты, природа и настоящее состояние.</p>
+    <a href="https://t.me/irina810k" target="_blank" class="bg-blue-500 px-8 py-4 rounded-2xl text-lg hover:bg-blue-600 inline-flex items-center gap-2">
+      <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+        <path d="M9.993 15.672l-.396 4.062c.567 0 .813-.243 1.108-.534l2.658-2.52 5.508 4.02c1.008.558 1.725.264 1.98-.936l3.588-16.824.001-.001c.315-1.47-.531-2.046-1.512-1.68L1.17 9.675c-1.422.558-1.401 1.356-.243 1.716l5.868 1.83L20.22 4.47c.63-.396 1.2-.177.729.219"/>
+      </svg>
+      Написать в Telegram
+    </a>
+  </div>
+</section>
+
+<!-- STORY -->
+<section class="py-20 px-6 max-w-4xl mx-auto text-center">
+  <h2 class="text-4xl font-bold mb-6">Это не просто поездка</h2>
+  <p class="text-lg leading-relaxed">Это пространство, где ты замедляешься. Где исчезает шум. Где появляется ясность. Алтай делает это мягко — через природу, воду, горы и тишину.</p>
+</section>
+
+<!-- GALLERY -->
+<section class="py-16 px-6 max-w-6xl mx-auto">
+  <h2 class="text-3xl font-bold mb-10 text-center">Живые моменты</h2>
+  <div class="grid md:grid-cols-3 gap-6">
+    <img src="https://i.ibb.co/krSckVH/photo-2026-04-28-18-33-04-2.jpg" onclick="openModal(this.src)" class="cursor-pointer rounded-3xl shadow-lg hover:scale-105 transition" />
+    <img src="https://i.ibb.co/kg8VjQ8k/photo-2026-04-28-18-33-05-2.jpg" onclick="openModal(this.src)" class="cursor-pointer rounded-3xl shadow-lg hover:scale-105 transition" />
+    <img src="https://i.ibb.co/dszS0Y9s/photo-2026-04-28-18-33-06.jpg" onclick="openModal(this.src)" class="cursor-pointer rounded-3xl shadow-lg hover:scale-105 transition" />
+  </div>
+
+  <!-- Modal -->
+  <div id="modal" class="fixed inset-0 bg-black/80 hidden items-center justify-center z-50" onclick="closeModal()">
+    <img id="modalImg" class="max-h-[90%] max-w-[90%] rounded-2xl" />
+  </div>
+
+  <script>
+    function openModal(src) {
+      document.getElementById('modal').classList.remove('hidden');
+      document.getElementById('modal').classList.add('flex');
+      document.getElementById('modalImg').src = src;
+    }
+    function closeModal() {
+      document.getElementById('modal').classList.add('hidden');
+      document.getElementById('modal').classList.remove('flex');
+    }
+  </script>
+</section>
+
+<!-- EXPERIENCE -->
+<section class="bg-gray-100 py-20 px-6">
+  <div class="max-w-6xl mx-auto grid md:grid-cols-3 gap-10">
+    <div class="bg-white p-8 rounded-3xl shadow">
+      <h3 class="text-xl font-bold mb-3">Природа</h3>
+      <p>Озеро, горы, кедры и места силы, где восстанавливается энергия.</p>
+    </div>
+    <div class="bg-white p-8 rounded-3xl shadow">
+      <h3 class="text-xl font-bold mb-3">Практики</h3>
+      <p>Медитации, работа с состоянием и глубокая внутренняя перезагрузка.</p>
+    </div>
+    <div class="bg-white p-8 rounded-3xl shadow">
+      <h3 class="text-xl font-bold mb-3">Впечатления</h3>
+      <p>Катер, водопады, трекинг и живые эмоции, которые остаются надолго.</p>
+    </div>
+  </div>
+</section>
+
+<!-- PROGRAM -->
+<section class="py-20 px-6 max-w-4xl mx-auto">
+  <h2 class="text-4xl font-bold mb-8 text-center">Что будет</h2>
+  <ul class="space-y-4 text-lg">
+    <li>✨ Медитации и практики</li>
+    <li>✨ Индивидуальная работа</li>
+    <li>✨ Трансформационная игра «Лила»</li>
+    <li>✨ Прогулки по местам силы</li>
+    <li>✨ Катер по Телецкому озеру</li>
+  </ul>
+</section>
+
+<!-- FORMAT -->
+<section class="bg-gray-100 py-20 px-6 text-center">
+  <h2 class="text-4xl font-bold mb-6">Формат</h2>
+  <p class="text-lg max-w-2xl mx-auto">Мы живём в одном красивом месте без переездов. Маленькая группа, внимание каждому, баланс отдыха и глубины.</p>
+</section>
+
+<!-- PRICE -->
+<section class="py-20 px-6 text-center bg-white">
+  <h2 class="text-4xl font-bold mb-6">Стоимость участия</h2>
+  <p class="text-5xl font-bold text-green-600 mb-4">96 000 ₽</p>
+  <p class="text-lg max-w-2xl mx-auto mb-6">В стоимость входит проживание, сопровождение, программа практик, экскурсии по ключевым локациям и прогулка на катере по Телецкому озеру.</p>
+  <p class="text-sm text-gray-500">*Проезд до Алтая оплачивается отдельно</p>
+</section>
+
+<!-- CTA -->
+<section id="contact" class="py-20 px-6 text-center">
+  <h2 class="text-4xl font-bold mb-6">Бронирование</h2>
+  <p class="mb-4">Июль, первая половина</p>
+  <a href="https://t.me/irina810k" target="_blank" class="bg-blue-500 text-white px-8 py-4 rounded-2xl text-lg hover:bg-blue-600 inline-flex items-center gap-2 mb-4">
+    <svg xmlns="http://www.w3.org/2000/svg" width="20" height="20" fill="currentColor" viewBox="0 0 24 24">
+      <path d="M9.993 15.672l-.396 4.062c.567 0 .813-.243 1.108-.534l2.658-2.52 5.508 4.02c1.008.558 1.725.264 1.98-.936l3.588-16.824.001-.001c.315-1.47-.531-2.046-1.512-1.68L1.17 9.675c-1.422.558-1.401 1.356-.243 1.716l5.868 1.83L20.22 4.47c.63-.396 1.2-.177.729.219"/>
+    </svg>
+    Написать в Telegram
+  </a>
+  <p class="text-lg">+7 905 623-30-47</p>
+  <p class="text-gray-500">Ирина Кузьмичева</p>
+</section>
+
+<footer class="py-6 text-center text-sm text-gray-400">
+  © Алтай ретрит
+</footer>
+
+</body>
+</html>
